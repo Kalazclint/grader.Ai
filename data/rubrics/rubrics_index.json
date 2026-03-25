@@ -1,0 +1,32 @@
+{
+  "00ec3fa2-d182-42d1-a6e3-3ab1964897a6": {
+    "rubric_id": "00ec3fa2-d182-42d1-a6e3-3ab1964897a6",
+    "assignment_name": "STAT427_Grading_Rubric.docx",
+    "total_points": 100.0,
+    "criteria": [
+      {
+        "criterion_id": "d4b69fa1-9d03-46b5-9cd0-1fc5a89c4d23",
+        "name": "Domain rubrics",
+        "description": "This rubric applies across all STAT 427 assignment types. Six domains are assessed; together they sum to 100 points.",
+        "max_points": 100.0,
+        "partial_credit": true
+      }
+    ],
+    "source_file": "tmpvy3jeclk.docx"
+  },
+  "8415b20c-2b2d-4d80-a8b7-89ac18f055d6": {
+    "rubric_id": "8415b20c-2b2d-4d80-a8b7-89ac18f055d6",
+    "assignment_name": "STAT427_Grading_Rubric.docx",
+    "total_points": 100.0,
+    "criteria": [
+      {
+        "criterion_id": "48270457-e635-4de9-93ea-7a6151c687d5",
+        "name": "Domain Assessment",
+        "description": "Six domains are assessed; together they sum to 100 points.",
+        "max_points": 100.0,
+        "partial_credit": true
+      }
+    ],
+    "source_file": "tmpzapcubp5.docx"
+  }
+}
